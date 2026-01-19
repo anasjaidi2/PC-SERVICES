@@ -1,0 +1,25 @@
+{
+	"contentrating" : "Everyone",
+	"description" : "GT3 RS shot on assetto corsa\n\nEnjoy :)",
+	"file" : "scene.json",
+	"general" : 
+	{
+		"properties" : 
+		{
+			"schemecolor" : 
+			{
+				"order" : 0,
+				"text" : "ui_browse_properties_scheme_color",
+				"type" : "color",
+				"value" : "0.2627450980392157 0.0196078431372549 0.2627450980392157"
+			}
+		}
+	},
+	"preview" : "preview.gif",
+	"ratingsex" : "none",
+	"ratingviolence" : "none",
+	"tags" : [ "Vehicle" ],
+	"title" : "GT3 RS",
+	"type" : "scene",
+	"version" : 0
+}
